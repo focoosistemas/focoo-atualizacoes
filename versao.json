@@ -1,9 +1,9 @@
 {
-  "versao": "2026.11.28.54",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.28.54.exe",
-  "sha256": "3f1d04d035a7419ce456c971ab5f155806533bbabbeff90157a5d59dd8083668",
-  "tamanho": 18792408,
-  "notas": "Corrige o erro ao instalar componentes (faltando certifi). A lista de autoridades certificadoras agora vem embutida no sistema como arquivo (cacert.crt), entao a NFS-e Nacional e a consulta de CNPJ validam o SSL sem precisar instalar nada pelo pip. O certifi deixou de ser componente obrigatorio.",
+  "versao": "2026.11.28.55",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.28.55.exe",
+  "sha256": "cd0336196fabd14acaed555cc1e830c6df29e14837b2ed9cebc902e669ec8e3a",
+  "tamanho": 18792180,
+  "notas": "SSL mais robusto: alem do arquivo embutido de autoridades, o sistema le tambem a loja de certificados do Windows da propria maquina. Resolve o 'certificate verify failed' ao emitir NFS-e em maquinas onde o Python nao lia a loja do Windows. Vale para NFS-e Nacional, consulta de CNPJ, cobranca no banco e atualizacao.",
   "data": "2026-11-28",
-  "assinatura": "ybO07Q6h4fEnCcP/8+jkht495iGGrwdZrG5EJBuylJHPyk7qY9ATofGtuqx+qwBuFOGDp/gMvHoOAhP3Xi2OAA=="
+  "assinatura": "QfWKFb9D84qZC3GAZzf5518yPdGRvzKgwcXpqQXH3TfP2LEooQpkQZYck+b0vpl9V8OFQoK3EnPuxCLwXcQHBw=="
 }
