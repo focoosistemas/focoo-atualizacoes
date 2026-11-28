@@ -1,9 +1,9 @@
 {
-  "versao": "2026.11.28.56",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.28.56.exe",
-  "sha256": "308a3aeb5e28ae144ff425b661b666a58bbe3d0fb0da4e46fbe56348f23b7ae0",
-  "tamanho": 18792716,
-  "notas": "Academia mais robusta: codigo de acesso passa a ser a matricula automaticamente (existentes e novos), o que alinha cartao, teclado e digital. Testar conexao da catraca Toletus nao da mais timeout quando a placa ja esta conectada (ela aceita uma conexao por vez). Ao editar o aluno e salvar ou cancelar, a ficha dele continua aberta. Inclui tambem a correcao de SSL da NFS-e (le a loja do Windows).",
+  "versao": "2026.11.28.57",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.28.57.exe",
+  "sha256": "3980f2a55df5aa1a5aa3e0e26641270c58b8953d91b7ed8932818540a7fbbe0e",
+  "tamanho": 18793061,
+  "notas": "Catraca Toletus: tempo de espera do Testar conexao aumentado para 15 segundos.",
   "data": "2026-11-28",
-  "assinatura": "xQeOEQLrYQ96iItiDB+dDq5ChBfr0WQkJ4eVsD6oX1oR81zKRXUSWAwbrFO0eXCSJxisxdXXc1+VizuvWRpEAw=="
+  "assinatura": "yuLVt0wn794dA0K+IwjPrfwEL+xrHrInx4nJPNKr3SqBvWDONBtDm1cqrUKEPQhu65HIJxGzK88ndvikjOsMDQ=="
 }
