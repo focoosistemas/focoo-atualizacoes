@@ -1,9 +1,9 @@
 {
-  "versao": "2026.11.28.52",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.28.52.exe",
-  "sha256": "81d7cda5eb5e803c81191474f08a479b07188527d90972724900308ff1df0a15",
-  "tamanho": 18670817,
-  "notas": "Academia: a importacao de alunos passa a aceitar a coluna 'Inicio cobranca' para definir em que mes a cobranca de cada aluno comeca (ex.: ativos em dezembro, bloqueados em novembro), sem precisar fazer rematricula na mao.",
+  "versao": "2026.11.28.53",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.28.53.exe",
+  "sha256": "25293cf6f8a67be90f620f27d8739e0ca3d2bd0fa5ab9f4c67fb5bf7200093a7",
+  "tamanho": 18669531,
+  "notas": "NFS-e Nacional: corrige o erro de SSL (certificate verify failed) ao gravar/testar o certificado. O modulo nacional e a consulta de CNPJ passam a usar a mesma lista de autoridades certificadoras (certifi) do resto do sistema, que ja embute no sistema.",
   "data": "2026-11-28",
-  "assinatura": "PIBo9Vw2QYXh+ZguWfjEfg2UwOZsaGoIA47P1PtGLReByfqo94FdEFfRYBQQkDiY6vI7+BRiF/HlNSqGYcVqAw=="
+  "assinatura": "AVnALjIixZ/4saRhhDLNjzD4Q1Ukc7o9AGxmUyH19UuOeztQ7GiQjcArh4fH3qARiZ6QsyKzEVl51Lsx1FpqCQ=="
 }
