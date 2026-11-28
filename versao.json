@@ -1,9 +1,9 @@
 {
-  "versao": "2026.11.28.53",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.28.53.exe",
-  "sha256": "25293cf6f8a67be90f620f27d8739e0ca3d2bd0fa5ab9f4c67fb5bf7200093a7",
-  "tamanho": 18669531,
-  "notas": "NFS-e Nacional: corrige o erro de SSL (certificate verify failed) ao gravar/testar o certificado. O modulo nacional e a consulta de CNPJ passam a usar a mesma lista de autoridades certificadoras (certifi) do resto do sistema, que ja embute no sistema.",
+  "versao": "2026.11.28.54",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.28.54.exe",
+  "sha256": "3f1d04d035a7419ce456c971ab5f155806533bbabbeff90157a5d59dd8083668",
+  "tamanho": 18792408,
+  "notas": "Corrige o erro ao instalar componentes (faltando certifi). A lista de autoridades certificadoras agora vem embutida no sistema como arquivo (cacert.crt), entao a NFS-e Nacional e a consulta de CNPJ validam o SSL sem precisar instalar nada pelo pip. O certifi deixou de ser componente obrigatorio.",
   "data": "2026-11-28",
-  "assinatura": "AVnALjIixZ/4saRhhDLNjzD4Q1Ukc7o9AGxmUyH19UuOeztQ7GiQjcArh4fH3qARiZ6QsyKzEVl51Lsx1FpqCQ=="
+  "assinatura": "ybO07Q6h4fEnCcP/8+jkht495iGGrwdZrG5EJBuylJHPyk7qY9ATofGtuqx+qwBuFOGDp/gMvHoOAhP3Xi2OAA=="
 }
