@@ -1,9 +1,9 @@
 {
-  "versao": "2026.11.28.57",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.28.57.exe",
-  "sha256": "3980f2a55df5aa1a5aa3e0e26641270c58b8953d91b7ed8932818540a7fbbe0e",
-  "tamanho": 18793061,
-  "notas": "Catraca Toletus: tempo de espera do Testar conexao aumentado para 15 segundos.",
-  "data": "2026-11-28",
-  "assinatura": "yuLVt0wn794dA0K+IwjPrfwEL+xrHrInx4nJPNKr3SqBvWDONBtDm1cqrUKEPQhu65HIJxGzK88ndvikjOsMDQ=="
+  "versao": "2026.11.30.58",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.30.58.exe",
+  "sha256": "e1b4545dd062f269e09fbdf5f100d9e08b265012fc8bc63a17b4a6f88aef78ba",
+  "tamanho": 18796047,
+  "notas": "Simples na NFS-e (regApIBSCBSSN, cAtvSN, opSimpNac 4); NF-e de entrada com CFOP livre; busca por nome e por atividade na NFS-e; botao Liberar saida na catraca; correcao do teste SEFAZ; catraca pausa no cadastro de digital.",
+  "data": "2026-11-30",
+  "assinatura": "r4nDo1FCZ+9FBePfEhbp3f94VnNVWKan9A+K1DP7hasuPM6Lpz5/oML4qYhDSw8INn8mU4ivfBLs1LYhOYmhCA=="
 }
