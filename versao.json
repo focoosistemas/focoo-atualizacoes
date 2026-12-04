@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.04.62",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.62.exe",
-  "sha256": "5d0332703baf223096d2fa9b6248e9eaaac01af0c9bb12b5801e93c6bb568177",
-  "tamanho": 18802297,
-  "notas": "Academia: bloqueio no proprio dia do vencimento (campo de dias aceita 0 = sem tolerancia). NFS-e junto com a mensalidade inclui os produtos SEM cadastro fiscal pelo valor total e sem identificar o nome; produtos com cadastro vao por NFC-e/NF-e no PDV. Aviso no rodape da tela quando alguem acessa a academia ou sai.",
+  "versao": "2026.12.04.63",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.63.exe",
+  "sha256": "f1e4004f40b21b52d51c65896c7894330824f89e5f62c0a4b71483bc6e2322d0",
+  "tamanho": 18800096,
+  "notas": "Academia: no painel inicial, os totais em R$ (em atraso, a vencer, recebido no mes) so aparecem para quem tem a permissao 'Ver valores e totais financeiros'. A ficha do aluno passa a recalcular o acesso ao abrir, refletindo a configuracao na hora.",
   "data": "2026-12-04",
-  "assinatura": "48Nmdw+8XAbOJIttep/Q/15YFd6N/BO5m644E5jIVND4636H5VnsVDbdN7YNKyCzusRM1o/71w3ZRWBcJ2sZBQ=="
+  "assinatura": "ch2veuwQsmltV2OxyHWePmJ/bZqGpAt3ESaQj96CsiIqzXoVg3oCgPF+EZe1IWz3ASQwIOTD5tl7C/EM38NuBg=="
 }
