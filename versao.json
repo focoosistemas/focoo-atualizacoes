@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.04.63",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.63.exe",
-  "sha256": "f1e4004f40b21b52d51c65896c7894330824f89e5f62c0a4b71483bc6e2322d0",
-  "tamanho": 18800096,
-  "notas": "Academia: no painel inicial, os totais em R$ (em atraso, a vencer, recebido no mes) so aparecem para quem tem a permissao 'Ver valores e totais financeiros'. A ficha do aluno passa a recalcular o acesso ao abrir, refletindo a configuracao na hora.",
+  "versao": "2026.12.04.64",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.64.exe",
+  "sha256": "30193f1fad8652d4af108eb4a0f4fee3fad5e6083aa2bc0a4e3c066b9599b0b6",
+  "tamanho": 18800373,
+  "notas": "Academia: o administrador sempre ve os totais em R$ no painel. A ocultacao de valores so vale para usuario carregado, nao-admin e sem a permissao; se a sessao nao carregar, nao oculta (evita esconder do admin).",
   "data": "2026-12-04",
-  "assinatura": "ch2veuwQsmltV2OxyHWePmJ/bZqGpAt3ESaQj96CsiIqzXoVg3oCgPF+EZe1IWz3ASQwIOTD5tl7C/EM38NuBg=="
+  "assinatura": "/tj6npc/7GRvDluujT2mR7wVSXq6jXayKAQ0BBRSRcc1OVKvf5xCHh4bRtMM4uQ3DHiWS0O1+b3N3xuxUvyhAA=="
 }
