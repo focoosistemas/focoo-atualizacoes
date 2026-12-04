@@ -1,9 +1,9 @@
 {
-  "versao": "2026.11.30.58",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.11.30.58.exe",
-  "sha256": "e1b4545dd062f269e09fbdf5f100d9e08b265012fc8bc63a17b4a6f88aef78ba",
-  "tamanho": 18796047,
-  "notas": "Simples na NFS-e (regApIBSCBSSN, cAtvSN, opSimpNac 4); NF-e de entrada com CFOP livre; busca por nome e por atividade na NFS-e; botao Liberar saida na catraca; correcao do teste SEFAZ; catraca pausa no cadastro de digital.",
-  "data": "2026-11-30",
-  "assinatura": "r4nDo1FCZ+9FBePfEhbp3f94VnNVWKan9A+K1DP7hasuPM6Lpz5/oML4qYhDSw8INn8mU4ivfBLs1LYhOYmhCA=="
+  "versao": "2026.12.04.59",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.59.exe",
+  "sha256": "75c8037ade6228723e510859e5319b1fc56d64b09c55d12c5aa06dc0ed3cc197",
+  "tamanho": 18801426,
+  "notas": "Academia: mensalidade isenta (fora do financeiro e da nota), cadastro unico de equipe (personal/professor/parceria), excluir cobrancas em atraso, secao Compras na ficha com ciclo de baixa e recibo, e vendas com nota do PDV na ficha do aluno.",
+  "data": "2026-12-04",
+  "assinatura": "S68AgCjl3RnskR0V6o/sNyKzAwW3a2HiJbFw43hkf2Z/n2RBfFa8reY+xls8U0nzjjXCWppFFC5K3RbeYCWtAg=="
 }
