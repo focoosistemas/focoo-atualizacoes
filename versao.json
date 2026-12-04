@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.04.61",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.61.exe",
-  "sha256": "162617025cc2ad5749393c5eae0d66d2c99c6288518438e630f6dc66a6879183",
-  "tamanho": 18798624,
-  "notas": "Catraca Toletus: removida a pausa no cadastro de digital (fim do WinError 10053 / 'desconectou ao cadastrar'); as portas 7878 e 7879 operam juntas, como confirmado em teste de campo. Keepalive curto e TCP_NODELAY na conexao de monitoramento para queda de rede e reconexao rapida. Nao altera digitais ja cadastradas.",
+  "versao": "2026.12.04.62",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.62.exe",
+  "sha256": "5d0332703baf223096d2fa9b6248e9eaaac01af0c9bb12b5801e93c6bb568177",
+  "tamanho": 18802297,
+  "notas": "Academia: bloqueio no proprio dia do vencimento (campo de dias aceita 0 = sem tolerancia). NFS-e junto com a mensalidade inclui os produtos SEM cadastro fiscal pelo valor total e sem identificar o nome; produtos com cadastro vao por NFC-e/NF-e no PDV. Aviso no rodape da tela quando alguem acessa a academia ou sai.",
   "data": "2026-12-04",
-  "assinatura": "fhrjmZeGlXsOTJyqUS8Ml15bscnKD4HRaSOg+JHmlYsxQWK/nnoyLI6n7Wk0RGsEOlOGXDV+RIbEQySvS9W6BA=="
+  "assinatura": "48Nmdw+8XAbOJIttep/Q/15YFd6N/BO5m644E5jIVND4636H5VnsVDbdN7YNKyCzusRM1o/71w3ZRWBcJ2sZBQ=="
 }
