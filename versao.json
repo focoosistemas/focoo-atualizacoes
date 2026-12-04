@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.04.59",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.59.exe",
-  "sha256": "75c8037ade6228723e510859e5319b1fc56d64b09c55d12c5aa06dc0ed3cc197",
-  "tamanho": 18801426,
-  "notas": "Academia: mensalidade isenta (fora do financeiro e da nota), cadastro unico de equipe (personal/professor/parceria), excluir cobrancas em atraso, secao Compras na ficha com ciclo de baixa e recibo, e vendas com nota do PDV na ficha do aluno.",
+  "versao": "2026.12.04.60",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.60.exe",
+  "sha256": "1ac06c2b4f1cf1a2694bbced02b7e500b6a06794ff01bbe88431a8cb3f59ff98",
+  "tamanho": 18797695,
+  "notas": "Academia: cadastro unico de produtos (fim da lista separada). Inventario definido pela origem: XML importado ou chave da nota de entrada informada. Produtos sem nota aparecem como 'pendente' com aviso para concluir o cadastro fiscal. Aviso ao vender produto pendente e lembrete de emitir a nota no PDV. Coluna Inventario (Sim/pendente) no relatorio de estoque.",
   "data": "2026-12-04",
-  "assinatura": "S68AgCjl3RnskR0V6o/sNyKzAwW3a2HiJbFw43hkf2Z/n2RBfFa8reY+xls8U0nzjjXCWppFFC5K3RbeYCWtAg=="
+  "assinatura": "HCcQVd2W7Gvyd99ZjxjWyfZpnfnTGbUjVJJIaY9T/MyJf/QR2yfN/hv++hrJmCk8Q5rmXsH8cYDKndfpapdZAA=="
 }
