@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.04.60",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.60.exe",
-  "sha256": "1ac06c2b4f1cf1a2694bbced02b7e500b6a06794ff01bbe88431a8cb3f59ff98",
-  "tamanho": 18797695,
-  "notas": "Academia: cadastro unico de produtos (fim da lista separada). Inventario definido pela origem: XML importado ou chave da nota de entrada informada. Produtos sem nota aparecem como 'pendente' com aviso para concluir o cadastro fiscal. Aviso ao vender produto pendente e lembrete de emitir a nota no PDV. Coluna Inventario (Sim/pendente) no relatorio de estoque.",
+  "versao": "2026.12.04.61",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.61.exe",
+  "sha256": "162617025cc2ad5749393c5eae0d66d2c99c6288518438e630f6dc66a6879183",
+  "tamanho": 18798624,
+  "notas": "Catraca Toletus: removida a pausa no cadastro de digital (fim do WinError 10053 / 'desconectou ao cadastrar'); as portas 7878 e 7879 operam juntas, como confirmado em teste de campo. Keepalive curto e TCP_NODELAY na conexao de monitoramento para queda de rede e reconexao rapida. Nao altera digitais ja cadastradas.",
   "data": "2026-12-04",
-  "assinatura": "HCcQVd2W7Gvyd99ZjxjWyfZpnfnTGbUjVJJIaY9T/MyJf/QR2yfN/hv++hrJmCk8Q5rmXsH8cYDKndfpapdZAA=="
+  "assinatura": "fhrjmZeGlXsOTJyqUS8Ml15bscnKD4HRaSOg+JHmlYsxQWK/nnoyLI6n7Wk0RGsEOlOGXDV+RIbEQySvS9W6BA=="
 }
