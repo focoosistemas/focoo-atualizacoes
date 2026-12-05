@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.04.65",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.65.exe",
-  "sha256": "318f6e9e1dadf5d093b8ccb783e90209295b5d6471edc705136b6710c5c6aa75",
-  "tamanho": 18800457,
-  "notas": "Academia: o ajuste 'bloquear por atraso' passa a ficar em um lugar so (campo 'Inativar por atraso na mensalidade apos (dias)'). A tela 'Regras de vencimento e acesso' so exibe o valor, nao edita mais, evitando que um salvamento sobrescreva o outro (era por isso que o 0 nao colava).",
-  "data": "2026-12-04",
-  "assinatura": "FA4AymaRy5arJTb6QAVBwGxxGO8mEpX53xGkjPQrNapLLjQp6YuEOYAVl/432yge2Kgn/s71Gky6R2sSrFAsCw=="
+  "versao": "2026.12.04.66",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.04.66.exe",
+  "sha256": "e9b899719a43174237b04df12dbd16818325e6d67381c9564bec4a8bc4bc614d",
+  "tamanho": 18800202,
+  "notas": "Catraca e diagnostico: logs do sistema agora gravam em dados/logs/emissor.log (com rotacao), incluindo falhas da catraca (Toletus e Control iD). Poll da catraca Toletus virou adaptativo: 250ms com movimento, 1s parada (libera mais rapido e alivia o servidor).",
+  "data": "2026-12-05",
+  "assinatura": "xB0R9tZn1XGRcsgmcz+c4dCOugXF3fYxYAukShZjMbvcJidT5hewh3GqiW9PbStMmb9XhpOjBNpi0vcuZefHBg=="
 }
