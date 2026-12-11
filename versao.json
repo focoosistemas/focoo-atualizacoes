@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.11.1",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.11.1.exe",
-  "sha256": "992920bf0566dc783a96c2eba3aea777d2c4ae51a4822fe80d165ee30b6153a8",
-  "tamanho": 18919202,
-  "notas": "Correcao da antecipacao de ICMS na entrada: destinatario do RJ comprando para revenda nao gera antecipacao (so incide em uso/consumo e ativo). Academia: plano fora de venda agora pode ser excluido quando nao ha aluno ativo nele (so inativos nao impedem). Download do XML das notas emitidas e capturadas mais robusto. Base da NT 2026.005 (grupo do Simples) preparada e desligada por padrao.",
+  "versao": "2026.12.11.2",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.11.2.exe",
+  "sha256": "24e66302ab0ae8ae1cef966915ab4834cc42abe656a32d630c2300ef228c4eac",
+  "tamanho": 18916885,
+  "notas": "Novo botao XML na tela de Estoque e Notas: baixa o XML das notas de entrada e saida que o sistema guardou (do arquivo em disco ou, se faltar, do DFe pela chave). Inclui as correcoes da versao anterior.",
   "data": "2026-12-11",
-  "assinatura": "ikSPQujPKYnV/EZH7eZndxUdVDqitryanFf5484QZgxqtSPuAQ2lik1fmbCIWIYZFMbDnC+Hbi9G7w38IdoJCw=="
+  "assinatura": "vZrhB3MzvtLyaTHMpivsPZ3fowIP35K35DahyeOfeAPemT71WnwGwWPIwA3cnXE+rBqlVpG8iayEIDlHczyQBA=="
 }
