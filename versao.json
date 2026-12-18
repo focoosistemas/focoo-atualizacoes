@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.11.2",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.11.2.exe",
-  "sha256": "24e66302ab0ae8ae1cef966915ab4834cc42abe656a32d630c2300ef228c4eac",
-  "tamanho": 18916885,
-  "notas": "Novo botao XML na tela de Estoque e Notas: baixa o XML das notas de entrada e saida que o sistema guardou (do arquivo em disco ou, se faltar, do DFe pela chave). Inclui as correcoes da versao anterior.",
-  "data": "2026-12-11",
-  "assinatura": "vZrhB3MzvtLyaTHMpivsPZ3fowIP35K35DahyeOfeAPemT71WnwGwWPIwA3cnXE+rBqlVpG8iayEIDlHczyQBA=="
+  "versao": "2026.12.18.1",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.18.1.exe",
+  "sha256": "749f49ff855c884a88aac184f9bf766d5a4ff801f6f635cd1d4be3e7f845e350",
+  "tamanho": 18806279,
+  "notas": "Academia: nos Planos, o botao \"Alunos\" mostra os clientes vinculados e permite desvincular (um ou todos) e apagar o plano. Mensalidades em atraso: alem de cancelar (mantem no historico), agora da para apagar de vez, na ficha do aluno e na nova tela Inadimplentes com selecao em lote. Inclui as correcoes do Emissor (NFS-e, XML, revenda de usados) ainda nao publicadas.",
+  "data": "2026-12-18",
+  "assinatura": "GDItvrqOZv0wjD5s4BkVqtbhV5GEYxdGKebLESyS/cqVAI+OOsBEcnMkB6LsXFi+Psj83iHSucmSW59isVSXDA=="
 }
