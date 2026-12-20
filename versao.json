@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.20.2",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.2.exe",
-  "sha256": "1c09fc24e04009f0acbb91fa665e9571b1b42eae9171c57629c838af5feed329",
-  "tamanho": 18810213,
-  "notas": "Envio automatico das notas para a contabilidade (API), agora tambem para NF-e e NFC-e alem da NFS-e: emissao, cancelamento e devolucao. Opcional e por empresa (Config NFS-e), desligado por padrao. Corrige falha de inicializacao da versao anterior.",
+  "versao": "2026.12.20.3",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.3.exe",
+  "sha256": "83f00e3035b23e4f9811631c03e024911e3adfd1acb741b2dea1ffd3045526fe",
+  "tamanho": 18939743,
+  "notas": "Mais robustez na abertura: um modulo com defeito nao impede mais o Emissor de abrir (protecoes no carregamento e na inicializacao). Sem mudanca de funcionalidade.",
   "data": "2026-12-20",
-  "assinatura": "6NUdw6GByckgq3dF7TZN9kcFMh7mRLWlg12ZRyBQ0lRlOAneDWPlZ11hyX/pq28P5w49pbZ+FrqO571H8FBtCA=="
+  "assinatura": "e2euVPUe94A4aPpkgqFraJfbE8zNZIi9tpxsFzNk3CMaNFYRUj+RN7LMBIX+gp+dYN6yhCOeNlaeARCiny9DCg=="
 }
