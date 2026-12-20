@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.18.1",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.18.1.exe",
-  "sha256": "749f49ff855c884a88aac184f9bf766d5a4ff801f6f635cd1d4be3e7f845e350",
-  "tamanho": 18806279,
-  "notas": "Academia: nos Planos, o botao \"Alunos\" mostra os clientes vinculados e permite desvincular (um ou todos) e apagar o plano. Mensalidades em atraso: alem de cancelar (mantem no historico), agora da para apagar de vez, na ficha do aluno e na nova tela Inadimplentes com selecao em lote. Inclui as correcoes do Emissor (NFS-e, XML, revenda de usados) ainda nao publicadas.",
-  "data": "2026-12-18",
-  "assinatura": "GDItvrqOZv0wjD5s4BkVqtbhV5GEYxdGKebLESyS/cqVAI+OOsBEcnMkB6LsXFi+Psj83iHSucmSW59isVSXDA=="
+  "versao": "2026.12.20.2",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.2.exe",
+  "sha256": "1c09fc24e04009f0acbb91fa665e9571b1b42eae9171c57629c838af5feed329",
+  "tamanho": 18810213,
+  "notas": "Envio automatico das notas para a contabilidade (API), agora tambem para NF-e e NFC-e alem da NFS-e: emissao, cancelamento e devolucao. Opcional e por empresa (Config NFS-e), desligado por padrao. Corrige falha de inicializacao da versao anterior.",
+  "data": "2026-12-20",
+  "assinatura": "6NUdw6GByckgq3dF7TZN9kcFMh7mRLWlg12ZRyBQ0lRlOAneDWPlZ11hyX/pq28P5w49pbZ+FrqO571H8FBtCA=="
 }
