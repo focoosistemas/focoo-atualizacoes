@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.20.7",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.7.exe",
-  "sha256": "4206a7557cc209db4a3d0c1d3c8e8fa5f6cd2cfcfca6127a449a3ea9e343f50d",
-  "tamanho": 19588474,
-  "notas": "Cupom do PDV: ao emitir NFC-e ou recibo, o sistema pergunta se quer imprimir o cupom para o cliente, e imprime direto na impressora termica. Nova opcao de largura do cupom (80mm ou 58mm) na configuracao de emissao.",
+  "versao": "2026.12.20.8",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.8.exe",
+  "sha256": "7f9bfc7d97e0924a5124b8c17d2ca5c1d5b8056fadea7edb2b9e6201a1fdd517",
+  "tamanho": 19588182,
+  "notas": "Financeiro: novos relatorios de Contas pagas e Contas recebidas (por data de pagamento, com fornecedor ou cliente, categoria, forma de pagamento e total), exportaveis em Excel e PDF, na tela de Relatorios financeiros.",
   "data": "2026-12-23",
-  "assinatura": "uctAKS7t/3YmPNb7CXoEgbk0BKdtcEJr++xMEMcAFALZWLe8rphg47InF8rcy3m8MDaQwpHHTV1AcBf2AHHbDg=="
+  "assinatura": "/MTVy+5ebHjr9ABh0oCnhRQymiKPDYb7lhcbSeugzbRN41xdjZcYk9dZuGNO9PAAvbcxylv+PZdXCo855pywBQ=="
 }
