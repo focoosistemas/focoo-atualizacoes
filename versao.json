@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.20.5",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.5.exe",
-  "sha256": "537666af3a2bae55fd926d1bd413cdd146af8f8123405fa96f207ea28ea7b612",
-  "tamanho": 19316988,
-  "notas": "Catraca da Academia: o Emissor passa a abrir sozinho quando o Windows liga (somente quando a catraca esta ativa), para a catraca funcionar com o computador ligado, sem depender de abrir a tela. Nenhuma mudanca na regra de liberacao.",
+  "versao": "2026.12.20.6",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.6.exe",
+  "sha256": "abefde05e2f177195837d79716af33e7c13896f3fa87ff4a83b40658b4dfed5c",
+  "tamanho": 19316075,
+  "notas": "Catraca da Academia mais rapida: a resposta ao cartao e a digital passa a chegar na hora (long-poll), inclusive com a janela do Emissor minimizada ou em segundo plano. Inclui o autostart da versao anterior. Nenhuma mudanca na regra de liberar ou negar.",
   "data": "2026-12-23",
-  "assinatura": "87FiOpDX1BU2JTejt5nVLrTxwzp+E637OXU116Wcn4dPvL5vPHahA6zw5D1pAPiGL96H83btw1VtoijiZx40CQ=="
+  "assinatura": "XVyQrteOp8jK8lV9iV6Z/gGG3ehbMP0GdAVZ8mdh1if8Zz2PYl3T67EamIcuuq1fLZDQYOLyw3d20X1IBIFRBg=="
 }
