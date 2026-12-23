@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.20.3",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.3.exe",
-  "sha256": "83f00e3035b23e4f9811631c03e024911e3adfd1acb741b2dea1ffd3045526fe",
-  "tamanho": 18939743,
-  "notas": "Mais robustez na abertura: um modulo com defeito nao impede mais o Emissor de abrir (protecoes no carregamento e na inicializacao). Sem mudanca de funcionalidade.",
-  "data": "2026-12-20",
-  "assinatura": "e2euVPUe94A4aPpkgqFraJfbE8zNZIi9tpxsFzNk3CMaNFYRUj+RN7LMBIX+gp+dYN6yhCOeNlaeARCiny9DCg=="
+  "versao": "2026.12.20.4",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.4.exe",
+  "sha256": "f2caf09ca6111f8fdf0117ba026de64127d8f0541783d822afdda5f473f9dd05",
+  "tamanho": 19316054,
+  "notas": "Melhorias internas: banco de dados mais rapido sob uso simultaneo (WAL), chave de integracao da contabilidade protegida neste computador, e registro no log quando a conexao fiscal precisa cair em modo sem verificacao de cadeia. Sem mudanca visivel no uso.",
+  "data": "2026-12-23",
+  "assinatura": "40NjTMZKJ9fpABymLV141bgX+lRnqKSpZfDks5s9Z0sOGCRsD4lG28B3zog52176Hj/wjDSOElhu7XBGIvkFDQ=="
 }
