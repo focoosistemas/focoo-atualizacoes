@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.20.6",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.6.exe",
-  "sha256": "abefde05e2f177195837d79716af33e7c13896f3fa87ff4a83b40658b4dfed5c",
-  "tamanho": 19316075,
-  "notas": "Catraca da Academia mais rapida: a resposta ao cartao e a digital passa a chegar na hora (long-poll), inclusive com a janela do Emissor minimizada ou em segundo plano. Inclui o autostart da versao anterior. Nenhuma mudanca na regra de liberar ou negar.",
+  "versao": "2026.12.20.7",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.7.exe",
+  "sha256": "4206a7557cc209db4a3d0c1d3c8e8fa5f6cd2cfcfca6127a449a3ea9e343f50d",
+  "tamanho": 19588474,
+  "notas": "Cupom do PDV: ao emitir NFC-e ou recibo, o sistema pergunta se quer imprimir o cupom para o cliente, e imprime direto na impressora termica. Nova opcao de largura do cupom (80mm ou 58mm) na configuracao de emissao.",
   "data": "2026-12-23",
-  "assinatura": "XVyQrteOp8jK8lV9iV6Z/gGG3ehbMP0GdAVZ8mdh1if8Zz2PYl3T67EamIcuuq1fLZDQYOLyw3d20X1IBIFRBg=="
+  "assinatura": "uctAKS7t/3YmPNb7CXoEgbk0BKdtcEJr++xMEMcAFALZWLe8rphg47InF8rcy3m8MDaQwpHHTV1AcBf2AHHbDg=="
 }
