@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.20.11",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.11.exe",
-  "sha256": "8db0627862843dffcb59cb59e3da64c8ceb5b98ae4fd53e924b94b6177153c21",
-  "tamanho": 19591510,
-  "notas": "Academia: correcao do controle de acesso. Matricula avulsa e compra de produto fiado nao bloqueiam mais a catraca; so a mensalidade do plano controla a entrada.",
+  "versao": "2026.12.20.12",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.12.exe",
+  "sha256": "44e39ad502bbe67b57ebf2a76432c97c6ef973848f624dfb2de6d910b6858cca",
+  "tamanho": 19592215,
+  "notas": "Emissao: aviso no painel quando a tabela de IBS/CBS do ano ainda nao chegou, para a emissao do regime normal nao parar de surpresa. Ja inclui as aliquotas de 2027 (CBS 10,4%, IBS 0,05% estado e 0,05% municipio).",
   "data": "2026-12-24",
-  "assinatura": "kkIX9En4Fpvtm1miLXvjEKRmWrT5K0hYvFAKHsZoJHXO+Ll99u/7U71r2BmfRdkvVcadTmb1CEIOv8P80dyABQ=="
+  "assinatura": "rbDO+OeLVbi8RJQQos6pm8kJ7dn2pLRXJZorcE3fAo+6m6DhjU9ciede0aCXqhsdS3GNp+tnKP15FQvIYBh7DQ=="
 }
