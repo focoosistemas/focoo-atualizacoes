@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.20.10",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.10.exe",
-  "sha256": "075f863a1bc2418dd223078543cafaa2992e8a42c65680c240b0a7970986c5e9",
-  "tamanho": 19592252,
-  "notas": "Academia: bloqueio por mensalidade com um ajuste so (0 bloqueia no dia do vencimento), sem brecha na catraca; saida manual pelo operador (por aluno e em todos os presentes); aviso flutuante de entrada e saida em qualquer tela e notificacao do Windows. Financeiro: lancar nota de compra como conta a pagar.",
+  "versao": "2026.12.20.11",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.11.exe",
+  "sha256": "8db0627862843dffcb59cb59e3da64c8ceb5b98ae4fd53e924b94b6177153c21",
+  "tamanho": 19591510,
+  "notas": "Academia: correcao do controle de acesso. Matricula avulsa e compra de produto fiado nao bloqueiam mais a catraca; so a mensalidade do plano controla a entrada.",
   "data": "2026-12-24",
-  "assinatura": "L7yd+yprYYwc8FLjq4fNdFzFkm8ZFhPsOeDzA2cYsv2v/+VSnlGVNEoJXjqUGwhBOr+B6jHtctbEe1/SR0K9Dw=="
+  "assinatura": "kkIX9En4Fpvtm1miLXvjEKRmWrT5K0hYvFAKHsZoJHXO+Ll99u/7U71r2BmfRdkvVcadTmb1CEIOv8P80dyABQ=="
 }
