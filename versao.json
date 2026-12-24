@@ -1,9 +1,9 @@
 {
-  "versao": "2026.12.20.8",
-  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.8.exe",
-  "sha256": "7f9bfc7d97e0924a5124b8c17d2ca5c1d5b8056fadea7edb2b9e6201a1fdd517",
-  "tamanho": 19588182,
-  "notas": "Financeiro: novos relatorios de Contas pagas e Contas recebidas (por data de pagamento, com fornecedor ou cliente, categoria, forma de pagamento e total), exportaveis em Excel e PDF, na tela de Relatorios financeiros.",
-  "data": "2026-12-23",
-  "assinatura": "/MTVy+5ebHjr9ABh0oCnhRQymiKPDYb7lhcbSeugzbRN41xdjZcYk9dZuGNO9PAAvbcxylv+PZdXCo855pywBQ=="
+  "versao": "2026.12.20.10",
+  "url": "https://raw.githubusercontent.com/focoosistemas/focoo-atualizacoes/main/instaladores/Emissor_FOCOO_Setup_2026.12.20.10.exe",
+  "sha256": "075f863a1bc2418dd223078543cafaa2992e8a42c65680c240b0a7970986c5e9",
+  "tamanho": 19592252,
+  "notas": "Academia: bloqueio por mensalidade com um ajuste so (0 bloqueia no dia do vencimento), sem brecha na catraca; saida manual pelo operador (por aluno e em todos os presentes); aviso flutuante de entrada e saida em qualquer tela e notificacao do Windows. Financeiro: lancar nota de compra como conta a pagar.",
+  "data": "2026-12-24",
+  "assinatura": "L7yd+yprYYwc8FLjq4fNdFzFkm8ZFhPsOeDzA2cYsv2v/+VSnlGVNEoJXjqUGwhBOr+B6jHtctbEe1/SR0K9Dw=="
 }
